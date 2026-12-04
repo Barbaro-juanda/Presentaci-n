@@ -436,6 +436,19 @@ html,body{background:#04202E}
 .lam.dark .andes .sn{fill:#072C3E}
 .lam.coral .andes path{fill:#7A1830}
 
+.flag.sm{width:24px;height:16px;margin-right:6px;top:-2px}
+.flag.big{width:62px;height:42px;margin-right:18px;top:-8px}
+.fl2{display:inline-block;margin-right:10px}
+.fl2 .flag{margin:0;width:28px;height:19px;top:-2px}
+.lam figure{margin:0}
+.cityphoto{overflow:hidden;border-radius:34px;box-shadow:0 20px 0 -6px rgba(214,63,98,.45),0 36px 50px -26px rgba(0,0,0,.55);border:6px solid #F7F0DE;background:#072C3E}
+.cityphoto img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.cityphoto.banner{border-radius:28px;box-shadow:0 14px 0 -4px rgba(214,63,98,.35)}
+.cityphoto.banner img{object-position:center 46%}
+.photo-circle{overflow:hidden;opacity:1!important;background:#E46A86}
+.photo-circle img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.photo-circle::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(214,63,98,.22)}
+
 </style>
 </head>
 <body>
@@ -455,12 +468,12 @@ html,body{background:#04202E}
 <section class="lam coral s-cover" data-k="cover" data-notas="Bloque 1. Dejar que el perrito complete el salto. &quot;Alicia, hoy presentamos nuestra recomendación para el primer salto internacional de Thinklicious.&quot; 15 segundos.">
 <div class="deco" aria-hidden="true"><span class="fx fx-ring" style="left:1760px;top:780px;width:120px;height:120px"></span><span class="fx fx-plus" style="left:1600px;top:990px;width:60px;height:60px"></span><span class="fx fx-dot" style="left:60px;top:940px;width:90px;height:90px"></span><span class="fx fx-ring" style="left:1820px;top:300px;width:56px;height:56px"></span></div>
 
-<div class="shp shp-ellipse fadein" style="position:absolute;left:1260px;top:200px;width:520px;height:520px;background:#E46A86;opacity:.55"></div>
+<div class="shp shp-ellipse fadein photo-circle" style="position:absolute;left:1260px;top:200px;width:520px;height:520px;background:#E46A86;opacity:.55"><img src="img/lima-atardecer.webp" alt="Avenida de Lima al atardecer, con estelas de luz de los autos"></div>
 <svg aria-label="Ruta punteada de Medellín a Lima" viewBox="0 0 740 680" width="740" height="680" style="position:absolute;left:1180px;top:190px;width:740px;height:680px">
 <path d="M40,560 Q370,-250 660,500" fill="none" stroke="#F7F0DE" stroke-width="7" stroke-dasharray="2 20" stroke-linecap="round" opacity=".9"/>
 <circle cx="40" cy="560" r="16" fill="#F7BF0D"/>
 <circle cx="660" cy="500" r="20" fill="#F7F0DE" stroke="#F7BF0D" stroke-width="6"/>
-<g class="avion"><path d="M-30 14 L28 -10 L10 22 L-4 18 L-12 36 L-18 20 Z" fill="#FFFFFF" stroke="#072C3E" stroke-width="3" stroke-linejoin="round"/></g></svg>
+</svg>
 <p class="city rise d2" style="left:1100px;top:780px;width:240px;text-align:center;font-size:28px">Medellín</p>
 <p class="city pop d4" style="left:1552px;top:724px;width:240px;text-align:right;font-size:34px;color:#F7BF0D"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Lima</p>
 <svg class="dog cover-dog" viewBox="0 0 600 275" style="left:1340px;top:192px;width:400px;height:184px;object-fit:contain" role="img" aria-label="El perro salchicha de Thinklicious corriendo"><ellipse class="shd" cx="300" cy="268" rx="190" ry="8" fill="rgba(7,44,62,.2)"/><g ><g class="all"><g class="rl"><image href="img/dog/rl.png" width="600" height="275"/></g><g class="fl"><image href="img/dog/fl.png" width="600" height="275"/></g><g class="tor"><image href="img/dog/torso.png" width="600" height="275"/></g><g class="ru"><image href="img/dog/ru.png" width="600" height="275"/></g><g class="fu"><image href="img/dog/fu.png" width="600" height="275"/></g><g class="tail"><image href="img/dog/tail.png" width="600" height="275"/></g><g class="head"><image href="img/dog/head.png" width="600" height="275"/><g class="ear"><image href="img/dog/ear.png" width="600" height="275"/></g></g></g></g></svg>
@@ -507,25 +520,25 @@ html,body{background:#04202E}
 <div class="fcol rise d1">
 <p class="lab"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M20 20l-4.200-4.200"/></svg></i>1. Cinco candidatos</p>
 <p class="cap">Criterios: cercanía, idioma y comercio electrónico.</p>
-<div class="chip"><span>Ecuador</span><span>4,2</span></div>
-<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</span><span>4,0</span></div>
-<div class="chip"><span>Paraguay</span><span>3,8</span></div>
-<div class="chip out"><span>México</span><span>3,2</span></div>
-<div class="chip out"><span>Chile</span><span>3,0</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</span><span>4,2</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</span><span>4,0</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</span><span>3,8</span></div>
+<div class="chip out"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de México"><rect width="10" height="20" fill="#006847"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#CE1126"/><circle cx="15" cy="10" r="2.800" fill="#8A6D3B"/></svg>México</span><span>3,2</span></div>
+<div class="chip out"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Chile"><rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D52B1E"/><rect width="10" height="10" fill="#0039A6"/><path d="M5 2.400 L5.900 4.800 L8.400 4.900 L6.400 6.400 L7.100 8.800 L5 7.400 L2.900 8.800 L3.600 6.400 L1.600 4.900 L4.100 4.800Z" fill="#fff"/></svg>Chile</span><span>3,0</span></div>
 </div>
 <div class="arrow rise d2"><div class="shp shp-arrow-right " style="background:#D63F62;width:70px;height:50px"></div></div>
 <div class="fcol rise d3">
 <p class="lab"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M10 20V4M16 20v-7M22 20H2"/></svg></i>2. Tres finalistas</p>
 <p class="cap">Cinco indicadores económicos del Banco Mundial (2021-2025). Calificación sobre 5.</p>
-<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</span></div>
-<div class="chip"><span>Ecuador</span></div>
-<div class="chip"><span>Paraguay</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</span></div>
+<div class="chip"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</span></div>
 </div>
 <div class="arrow rise d4"><div class="shp shp-arrow-right " style="background:#D63F62;width:70px;height:50px"></div></div>
 <div class="fcol rise d5">
 <p class="lab"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8M10 18h4"/></svg></i>3. Un ganador</p>
 <p class="cap">Análisis de seis entornos y matriz de selección.</p>
-<div class="chip win"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</span><span>78%</span></div>
+<div class="chip win"><span><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</span><span>78%</span></div>
 </div>
 </div>
 
@@ -548,7 +561,7 @@ html,body{background:#04202E}
 <p class="eyebrow rise">Análisis de entornos</p>
 <h2 class="rise d1" style="margin-bottom:24px;font-size:72px"><span class="w">Seis</span> <span class="w">entornos,</span> <span class="w">34</span> <span class="w">indicadores</span></h2>
 <div class="eg rise d2" role="table" aria-label="Puntaje por entorno de Perú, Ecuador y Paraguay">
-<div class="h">Entorno</div><div class="h">Qué analizamos</div><div class="h" style="text-align:center"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</div><div class="h" style="text-align:center">Ecuador</div><div class="h" style="text-align:center">Paraguay</div><div class="h">Lo que encontramos</div>
+<div class="h">Entorno</div><div class="h">Qué analizamos</div><div class="h" style="text-align:center"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</div><div class="h" style="text-align:center"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</div><div class="h" style="text-align:center"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</div><div class="h">Lo que encontramos</div>
 <div class="e"><i class="ichip xs "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.5v11M14.8 9c-.5-1-1.600-1.500-2.800-1.500-1.600 0-2.700.8-2.700 2s1 1.700 2.700 2.100 2.700.9 2.700 2.100-1.100 2-2.700 2c-1.300 0-2.400-.6-2.900-1.600"/></svg></i><div class="et">Económico<span>Peso 30%</span></div></div><div class="w">PIB, PIB per cápita, inflación, desempleo, moneda y población</div><div class="n best">83%</div><div class="n">80%</div><div class="n">77%</div><div class="f">Gana Perú: crece 3,4%, inflación de 1,5% y un sol estable</div>
 <div class="e"><i class="ichip xs "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14c3 0 4.500 2 4.500 5"/></svg></i><div class="et">Cultural<span>Peso 20%</span></div></div><div class="w">Hofstede, idioma, religión y nivel educativo</div><div class="n">80%</div><div class="n best">82%</div><div class="n">71%</div><div class="f">Ecuador por poco; en Perú el 82,6% habla castellano</div>
 <div class="e"><i class="ichip xs "><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-3 7a3 3 0 0 0 6 0zM19 8l-3 7a3 3 0 0 0 6 0z"/></svg></i><div class="et">Político y legal<span>Peso 15%</span></div></div><div class="w">Estabilidad, corrupción, ley, regulación, propiedad intelectual y riesgo país</div><div class="n best">53%</div><div class="n">46%</div><div class="n">48%</div><div class="f">Débil en los tres; Perú es el menos débil</div>
@@ -569,16 +582,16 @@ html,body{background:#04202E}
 <div class="row" style="gap:80px;align-items:flex-start">
 <div style="flex:1.25">
 <div class="bars">
-<div class="bar rise d1"><span class="nm" style="color:#D63F62"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</span><div class="tr"><i class="ichip md crown"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8M10 18h4"/></svg></i><div class="fl grow d2" style="width:78%;background:#D63F62"></div></div><p class="v n" style="color:#D63F62">78%</p></div>
-<div class="bar rise d2"><span class="nm">Ecuador</span><div class="tr"><div class="fl grow d3" style="width:72%;background:#4F7286"></div></div><p class="v n">72%</p></div>
-<div class="bar rise d3"><span class="nm">Paraguay</span><div class="tr"><div class="fl grow d4" style="width:66%;background:#C99A06"></div></div><p class="v n">66%</p></div>
+<div class="bar rise d1"><span class="nm" style="color:#D63F62"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</span><div class="tr"><i class="ichip md crown"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a3 3 0 0 0 3 3M17 6h3v2a3 3 0 0 1-3 3M12 14v4M8 21h8M10 18h4"/></svg></i><div class="fl grow d2" style="width:78%;background:#D63F62"></div></div><p class="v n" style="color:#D63F62">78%</p></div>
+<div class="bar rise d2"><span class="nm"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</span><div class="tr"><div class="fl grow d3" style="width:72%;background:#4F7286"></div></div><p class="v n">72%</p></div>
+<div class="bar rise d3"><span class="nm"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</span><div class="tr"><div class="fl grow d4" style="width:66%;background:#C99A06"></div></div><p class="v n">66%</p></div>
 </div>
 <p class="lede rise d4" style="margin-top:40px;font-size:26px">Cada indicador se calificó de 1 a 5 y se expresó en porcentaje (×20). Ponderación: económico 30%, cultural 20%, político 15%, tecnológico 15%, comercial 15% e inversión 5%.</p>
 </div>
 <div class="card rise d3" style="flex:1">
 <h3>Prueba de sensibilidad</h3>
 <table class="wt">
-<tr><th>Ponderación</th><th>Perú</th><th>Ecuador</th><th>Paraguay</th></tr>
+<tr><th>Ponderación</th><th><svg class="flag inl sm" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</th><th><svg class="flag inl sm" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</th><th><svg class="flag inl sm" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</th></tr>
 <tr><td>Propuesta del equipo</td><td class="pe">78,4%</td><td>72,3%</td><td>65,6%</td></tr>
 <tr><td>Plantilla original</td><td class="pe">83,5%</td><td>73,2%</td><td>62,4%</td></tr>
 <tr><td>Pesos iguales</td><td class="pe">78,7%</td><td>68,5%</td><td>61,2%</td></tr>
@@ -618,8 +631,8 @@ html,body{background:#04202E}
 <circle cx="330" cy="720" r="22" fill="#D63F62" stroke="#F7F0DE" stroke-width="6"/>
 </svg>
 <p class="city" style="left:802px;top:222px;width:300px">Medellín<span>Thinklicious</span></p>
-<p class="city off" style="left:188px;top:438px;width:300px;text-align:right">Quito<span>Ecuador · 72%</span></p>
-<p class="city off" style="left:738px;top:846px;width:300px;text-align:right">Asunción<span>Paraguay · 66%</span></p>
+<p class="city off" style="left:188px;top:438px;width:300px;text-align:right"><span class="fl2"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg></span>Quito<span>Ecuador · 72%</span></p>
+<p class="city off" style="left:738px;top:846px;width:300px;text-align:right"><span class="fl2"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg></span>Asunción<span>Paraguay · 66%</span></p>
 <p class="city land" style="left:308px;top:882px;width:300px;text-align:center;color:#F7BF0D;font-size:40px">Lima <svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg><span style="color:#F7F0DE">Perú · 78%</span></p>
 <svg class="dog salto-dog" viewBox="0 0 600 275" style="left:318px;top:714px;width:280px;height:128px;object-fit:contain" role="img" aria-label="El perro salchicha de Thinklicious corriendo"><ellipse class="shd" cx="300" cy="268" rx="190" ry="8" fill="rgba(7,44,62,.2)"/><g transform="translate(600 0) scale(-1 1)"><g class="all"><g class="rl"><image href="img/dog/rl.png" width="600" height="275"/></g><g class="fl"><image href="img/dog/fl.png" width="600" height="275"/></g><g class="tor"><image href="img/dog/torso.png" width="600" height="275"/></g><g class="ru"><image href="img/dog/ru.png" width="600" height="275"/></g><g class="fu"><image href="img/dog/fu.png" width="600" height="275"/></g><g class="tail"><image href="img/dog/tail.png" width="600" height="275"/></g><g class="head"><image href="img/dog/head.png" width="600" height="275"/><g class="ear"><image href="img/dog/ear.png" width="600" height="275"/></g></g></g></g></svg>
 <img class="stk land" src="img/corazon.png" alt="" style="left:548px;top:698px;width:110px;height:110px;object-fit:contain">
@@ -628,7 +641,7 @@ html,body{background:#04202E}
 <h2 class="rise d1" style="font-size:96px"><span class="w">Medellín</span> <span class="w">–</span> <span class="w">Lima</span></h2>
 <p class="late" style="font-size:32px;color:#C9D6DD;margin-top:30px">Evaluamos tres destinos. Quito y Asunción quedaron en el camino: el salto es a Lima.</p>
 </div>
-
+<figure class="cityphoto" style="position:absolute;left:1180px;top:500px;width:612px;height:430px"><img src="img/lima-costa.webp" alt="Vista aérea de Lima junto al mar: acantilados, la Costa Verde y la iglesia de Miraflores"></figure>
 </section>
 <section class="lam ft s-clientes" data-k="clientes" data-notas="Bloque 2. Razón 1. &quot;De cada 100 negocios peruanos que venden en línea, solo 9 tienen tienda virtual o app propia. Y unos 701.000 comercios venden por redes sociales y cobran con billeteras digitales (Lozano, 2026).&quot; Esa brecha es el mercado de Thinklicious, y está creciendo: 50,4% más ventas en un año.">
 <div class="deco" aria-hidden="true"><span class="fx fx-ring" style="left:1760px;top:780px;width:120px;height:120px"></span><span class="fx fx-plus" style="left:1600px;top:990px;width:60px;height:60px"></span><span class="fx fx-ring" style="left:60px;top:940px;width:90px;height:90px"></span><span class="fx fx-plus" style="left:1820px;top:300px;width:56px;height:56px"></span></div>
@@ -657,7 +670,7 @@ html,body{background:#04202E}
 <p class="eyebrow rise">2 · Marco normativo</p>
 <h2 class="rise d1" style="max-width:1500px"><span class="w">Tres</span> <span class="w">acuerdos</span> <span class="w">vigentes</span> <span class="w">con</span> <span class="w">Colombia</span></h2>
 <div class="ag rise d2">
-<div class="hd" style="align-items:flex-start">Acuerdo con Colombia</div><div class="hd pe"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#FFFFFF"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/><circle cx="15" cy="10" r="1.500" fill="#2F7D4F"/></svg>Perú</div><div class="hd">Ecuador</div><div class="hd">Paraguay</div>
+<div class="hd" style="align-items:flex-start">Acuerdo con Colombia</div><div class="hd pe"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Perú"><rect width="30" height="20" fill="#fff"/><rect width="10" height="20" fill="#D91023"/><rect x="20" width="10" height="20" fill="#D91023"/><circle cx="15" cy="10" r="3" fill="#C9A24B"/></svg>Perú</div><div class="hd"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</div><div class="hd"><svg class="flag inl" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</div>
 <div class="lb"><h3>Comunidad Andina</h3><p>Decisión 578: evita la doble tributación</p></div><div class="c pe"><p class="yes">Sí</p></div><div class="c"><p class="yes">Sí</p></div><div class="c"><p class="no">No</p></div>
 <div class="lb"><h3>Alianza del Pacífico</h3><p>Capítulos de servicios y comercio electrónico</p></div><div class="c pe"><p class="yes">Sí</p></div><div class="c"><p class="no">No</p></div><div class="c"><p class="no">No</p></div>
 <div class="lb"><h3>Tratado de protección de inversiones (APPRI)</h3><p>Ley 1342 de 2009</p></div><div class="c pe"><p class="yes">Sí</p></div><div class="c"><p class="no">No</p></div><div class="c"><p class="no">No</p></div>
@@ -679,7 +692,7 @@ html,body{background:#04202E}
 <div class="stat rise d5" style="flex:1"><i class="ichip md corner"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><circle cx="17" cy="9" r="2.500"/><path d="M16.500 14c3 0 4.500 2 4.500 5"/></svg></i><p class="num">+220</p><p>Empresas colombianas agrupadas en el Consejo Empresarial Colombiano en Perú</p></div>
 </div>
 <p class="source">Fuentes: Skyscanner (2026); INEI (2018); ProActivo (2026); Agencia IP (2024); Piragauta López (2026).</p>
-
+<figure class="cityphoto banner" style="position:absolute;left:128px;top:812px;width:1664px;height:160px"><img src="img/lima-aerea.webp" alt="Vista aérea de Lima: torres y casas junto a los acantilados de la Costa Verde"></figure>
 </section>
 <section class="lam ft s-porqueno" data-k="porqueno" data-notas="Bloque 2. Reconocer lo que cada rival hace bien da credibilidad: Ecuador es más estable y Paraguay crece más. Pero para una consultora remota pesan más los clientes digitales, los acuerdos para vender servicios y la cercanía, y ahí Perú gana. En Paraguay, la incertidumbre: en noviembre de 2026 renunció el presidente en medio de la crisis de Ueno Bank.">
 <div class="deco" aria-hidden="true"><span class="fx fx-plus" style="left:1600px;top:990px;width:60px;height:60px"></span><span class="fx fx-dot" style="left:60px;top:940px;width:90px;height:90px"></span><span class="fx fx-ring" style="left:1820px;top:300px;width:56px;height:56px"></span><span class="fx fx-plus" style="left:40px;top:420px;width:44px;height:44px"></span><svg class="andes" viewBox="0 0 1920 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220V150L140 70 230 130 380 30 520 140 640 90 760 160 900 60 1040 150 1180 80 1320 160 1460 50 1600 130 1740 80 1920 150V220Z"/><path class="sn" d="M380 30L340 62 370 56 395 74 420 52Z M900 60L862 92 890 86 915 104 940 82Z M1460 50L420 0Z"/></svg></div>
@@ -688,10 +701,10 @@ html,body{background:#04202E}
 <p class="eyebrow rise">Comparación con los finalistas</p>
 <h2 class="rise d1" style="font-size:76px"><span class="w">Por</span> <span class="w">qué</span> <span class="w">no</span> <span class="w">Ecuador</span> <span class="w">ni</span> <span class="w">Paraguay</span></h2>
 <div class="vs2">
-<div class="cd rise d2"><div class="hd"><h3>Ecuador</h3><p class="num">72%</p></div>
+<div class="cd rise d2"><div class="hd"><h3><svg class="flag inl big" viewBox="0 0 30 20" aria-label="Bandera de Ecuador"><rect width="30" height="10" fill="#FFD100"/><rect y="10" width="30" height="5" fill="#0033A0"/><rect y="15" width="30" height="5" fill="#DA121A"/><circle cx="15" cy="10" r="3" fill="#8A6D3B"/></svg>Ecuador</h3><p class="num">72%</p></div>
 <p class="lb pro"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7.500 12.500l3 3 6-6.500"/></svg></i>A su favor</p><ul><li>Economía dolarizada, inflación de 0,7%</li><li>Ligera ventaja cultural</li></ul>
 <p class="lb con"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9.500 16.500h-19z"/><path d="M12 10v5M12 18v.1"/></svg></i>Por qué queda atrás</p><ul><li>Menos pagos digitales: 43,3% frente a 51,7%</li><li>Sin Alianza del Pacífico ni tratado de inversión</li><li>Riesgo país C, frente a B de Perú</li></ul></div>
-<div class="cd rise d3"><div class="hd"><h3>Paraguay</h3><p class="num">66%</p></div>
+<div class="cd rise d3"><div class="hd"><h3><svg class="flag inl big" viewBox="0 0 30 20" aria-label="Bandera de Paraguay"><rect width="30" height="7" fill="#D52B1E"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#0038A8"/><circle cx="15" cy="10" r="2.600" fill="none" stroke="#2F7D4F" stroke-width="1"/></svg>Paraguay</h3><p class="num">66%</p></div>
 <p class="lb pro"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7.500 12.500l3 3 6-6.500"/></svg></i>A su favor</p><ul><li>Mayor crecimiento: 6,6% en 2025</li><li>Bajo riesgo de desastres</li></ul>
 <p class="lb con"><i class="ichip xs inl"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9.500 16.500h-19z"/><path d="M12 10v5M12 18v.1"/></svg></i>Por qué queda atrás</p><ul><li>Solo un acuerdo de bienes con Colombia</li><li>2 horas de diferencia y sin vuelo directo</li><li>Incertidumbre política en 2026</li></ul></div>
 </div>
@@ -956,7 +969,7 @@ function Dog(svg){
   var Q=function(c){ return svg.querySelector(c) };
   var all=Q(".all"), tor=Q(".tor"), head=Q(".head"), ear=Q(".ear"), tail=Q(".tail"), shd=Q(".shd");
   var legs={fu:[Q(".fu"),512,205],fl:[Q(".fl"),510,235],ru:[Q(".ru"),74,220],rl:[Q(".rl"),74,230]};
-  var st={t:0,w:0,y:0};
+  var st={t:0,w:0,y:0,sp:0,cr:0};
   var R=function(el,a,x,y){ el.setAttribute("transform","rotate("+a.toFixed(1)+" "+x+" "+y+")") };
   var lerp=function(a,b,w){ return a+(b-a)*w };
   function apply(){
@@ -964,16 +977,17 @@ function Dog(svg){
     /* patas: galope (delanteras juntas, traseras en contrafase); en el aire conservan la pose original */
     var fa=22+26*s(rt), fb=22+26*s(rt+.7), ra=-(22+30*s(rt+Math.PI)), rb=-(22+30*s(rt+Math.PI+.7));
     var fly=3*s(rt*2);
-    R(legs.fu[0],lerp(fa,fly,w),legs.fu[1],legs.fu[2]); R(legs.fl[0],lerp(fb,-fly,w),legs.fl[1],legs.fl[2]);
-    R(legs.ru[0],lerp(ra,-fly,w),legs.ru[1],legs.ru[2]); R(legs.rl[0],lerp(rb,fly,w),legs.rl[1],legs.rl[2]);
+    var sp=st.sp, cr=st.cr;
+    R(legs.fu[0],lerp(lerp(fa,fly,w),88+cr*8,sp),legs.fu[1],legs.fu[2]); R(legs.fl[0],lerp(lerp(fb,-fly,w),94+cr*8,sp),legs.fl[1],legs.fl[2]);
+    R(legs.ru[0],lerp(lerp(ra,-fly,w),-(84+cr*10),sp),legs.ru[1],legs.ru[2]); R(legs.rl[0],lerp(lerp(rb,fly,w),-(92+cr*10),sp),legs.rl[1],legs.rl[2]);
     /* torso: sube y baja, cabecea con el paso y se estira y se encoge como un salchicha al galopar */
-    var bob=-Math.abs(s(rt))*9*iw+st.y, pitch=lerp(3.5*s(2*rt+1),-5,w);
+    var bob=-Math.abs(s(rt))*9*iw*(1-sp)+st.y+cr*16+sp*s(rt*.5)*1.5, pitch=lerp(3.5*s(2*rt+1)*(1-sp),-5,w)+cr*6;
     all.setAttribute("transform","translate(0 "+bob.toFixed(1)+") rotate("+pitch.toFixed(2)+" 300 160)");
-    var sx=1+.035*s(2*rt+.4)*iw+.02*w, sy=1-.05*s(2*rt+.4)*iw;
+    var sx=1+.035*s(2*rt+.4)*iw*(1-sp)+.02*w+cr*.05, sy=1-.05*s(2*rt+.4)*iw*(1-sp)-cr*.1+sp*.012*s(rt*.5);
     tor.setAttribute("transform","translate(300 160) scale("+sx.toFixed(3)+" "+sy.toFixed(3)+") translate(-300 -160)");
-    R(head,lerp(6*s(2*rt+.8),-4,w),503,140);
+    R(head,lerp(6*s(2*rt+.8),-4,w)*(1-sp)+sp*(-5+3*s(rt*.5)),503,140);
     R(ear,lerp(8+14*s(2*rt+2.1),22*s(rt*3),w)+ (w?6:0),480,32);
-    R(tail,lerp(16*s(4*rt),-10+10*s(rt*5),w),98,148);
+    R(tail,lerp(16*s(4*rt),-10+10*s(rt*5),w)*(1-sp)+sp*14*s(rt*2.4),98,148);
     if(shd){ shd.setAttribute("transform","scale("+(1+st.y/420).toFixed(3)+" 1)"); shd.setAttribute("transform","translate("+(300*(1-(1+st.y/420))).toFixed(1)+" 0) scale("+(1+st.y/420).toFixed(3)+" 1)"); shd.setAttribute("opacity",Math.max(.25,1+st.y/360).toFixed(2)) }
   }
   apply();
@@ -1032,6 +1046,8 @@ function entrar(n){
   tl.from(q(".ichip"),{scale:0,rotate:-60,duration:.55,stagger:.07,ease:"back.out(2.6)"},1.1);
   tl.from(q(".illw"),{scale:.7,opacity:0,rotate:-4,duration:.9,ease:"back.out(1.5)"},1);
   cuentaTodo(s,tl,1.0);
+  if(has(".cityphoto")){ tl.from(q(".cityphoto"),{clipPath:"inset(0 0 100% 0 round 34px)",y:60,duration:1.1,ease:"power3.inOut"},1.1).from(q(".cityphoto img"),{scale:1.35,duration:1.8,ease:"power3.out"},1.1); B(g.to(q(".cityphoto img"),{scale:1.1,duration:8,yoyo:true,repeat:-1,ease:"sine.inOut",delay:3})) }
+  if(has(".photo-circle img")){ tl.from(q(".photo-circle img"),{scale:1.5,duration:2,ease:"power3.out"},.2); B(g.to(q(".photo-circle img"),{scale:1.12,duration:9,yoyo:true,repeat:-1,ease:"sine.inOut",delay:2})) }
   /* ── piezas con guion propio ── */
   if(k==="cover"){
     var path=s.querySelector("svg path"), plane=s.querySelector(".avion"), len=path?path.getTotalLength():0;
@@ -1043,12 +1059,28 @@ function entrar(n){
       var vuelo=g.timeline({repeat:-1,repeatDelay:2.5,delay:4.5}); bucles.push(vuelo);
       vuelo.to(st,{p:1,duration:3,ease:"power1.inOut",onStart:function(){ st.p=0 },onUpdate:function(){ place(st.p) }});
     }
-    var cd=Dog(q(".cover-dog")[0]); cd.st.w=1; cd.apply(); B(cd.run());
-    tl.from(q(".cover-dog"),{x:-320,y:420,rotate:-18,duration:1.7,ease:"power3.out"},.3)
-      .to(cd.st,{w:0,duration:.3,onUpdate:cd.apply},1.8)
-      .from(q(".city"),{y:40,opacity:0,duration:.6,stagger:.3},1.4)
-      .from(q(".wm"),{y:-30,opacity:0,duration:.6},.2);
-    B(cd.jumpLoop(150,2.2));
+    var cel=q(".cover-dog")[0], cd=Dog(cel); B(cd.run());
+    /* camino del salto: la línea punteada (svg 1180,190) de Medellín a Lima; el perro arranca de pie junto al punto amarillo */
+    var P0=[1220,750], C0=[1550,-60], P2=[1840,690];
+    var bez=function(t){ var u=1-t; return [u*u*P0[0]+2*u*t*C0[0]+t*t*P2[0], u*u*P0[1]+2*u*t*C0[1]+t*t*P2[1]] };
+    var tang=function(t){ var u=1-t; return Math.atan2(2*u*(C0[1]-P0[1])+2*t*(P2[1]-C0[1]), 2*u*(C0[0]-P0[0])+2*t*(P2[0]-C0[0]))*180/Math.PI };
+    var pos={t:0,vis:0}, place=function(){
+      var p=bez(pos.t), off=[195+(-240-195)*pos.t, -73+(-70+73)*pos.t];
+      g.set(cel,{x:p[0]+off[0]-200-1340,y:p[1]+off[1]-92-192,rotation:tang(pos.t)*.6*Math.sin(Math.PI*Math.min(1,pos.t*1.05)),transformOrigin:"50% 50%",opacity:pos.vis});
+    };
+    var fly=g.timeline({repeat:-1,repeatDelay:1.2,delay:1.0}); B(fly);
+    fly.set(pos,{t:0,vis:0}).call(function(){ cd.st.sp=1; cd.st.cr=0; cd.st.w=0; place() })
+       .to(pos,{vis:1,duration:.5,onUpdate:place})
+       .to({},{duration:1.3})                                                           /* de pie, respirando y moviendo la cola */
+       .to(cd.st,{cr:1,duration:.4,ease:"power2.inOut",onUpdate:cd.apply})              /* se agacha para tomar impulso */
+       .to(cd.st,{cr:0,sp:0,w:1,duration:.22,ease:"power3.out",onUpdate:cd.apply})      /* se estira y despega */
+       .to(pos,{t:1,duration:1.9,ease:"sine.inOut",onUpdate:place},"<")                  /* vuela por el arco hasta Lima */
+       .to(cd.st,{w:0,duration:.35,onUpdate:cd.apply},"-=.45")                           /* baja las patas y cae corriendo */
+       .to({},{duration:1.1})                                                           /* trota en Lima */
+       .to(pos,{vis:0,duration:.5,onUpdate:place});
+    place();
+    tl.from(q(".city"),{y:40,opacity:0,duration:.6,stagger:.3},1.4).from(q(".wm"),{y:-30,opacity:0,duration:.6},.2);
+    cd.st.sp=1; cd.apply(); g.set(cel,{opacity:0});
     B(g.to(q(".shp-ellipse"),{scale:1.06,duration:3,yoyo:true,repeat:-1,ease:"sine.inOut"}));
   }
   if(k==="salto"){
@@ -1112,7 +1144,7 @@ function ir(n){
   if(tl){tl.progress(1).kill(); tl=null}
   bucles.forEach(function(b){b.kill()}); bucles=[];
   /* solo en el escenario: las copias de la cuadrícula no se tocan */
-  if(g) g.set(stage.querySelectorAll(".lam *"),{clearProps:"transform,opacity,strokeDashoffset"}); [].forEach.call(stage.querySelectorAll(".lam .dib *, .lam .checks path"),function(e){ e.removeAttribute("stroke-dashoffset") });
+  if(g) g.set(stage.querySelectorAll(".lam *:not(.flag):not(.flag *)"),{clearProps:"transform,opacity,strokeDashoffset"}); [].forEach.call(stage.querySelectorAll(".lam .dib *, .lam .checks path"),function(e){ e.removeAttribute("stroke-dashoffset") });
   L.forEach(function(s,k){s.classList.toggle("on",k===n)});
   stage.classList.toggle("hud-oscuro",/dark|coral/.test(L[n].className));
   var vuelta=i; i=n;
