@@ -969,8 +969,8 @@ function Dog(svg){
   var Q=function(c){ return svg.querySelector(c) };
   var all=Q(".all"), tor=Q(".tor"), head=Q(".head"), collar=Q(".collar"), ear=Q(".ear"), tail=Q(".tail"), shd=Q(".shd");
   /* patas: los recortes exactos del dibujo original. Pose "salto" = la original (sin transformar). Pose "de pie" = el mismo recorte girado y acortado bajo el torso */
-  var LG={ r:{el:Q(".LGR"),p:[70,224],st:{t:[128,236],th:-57,sx:.95,sy:.72},ph:0,  dir:1},
-           f:{el:Q(".LGF"),p:[500,205],st:{t:[438,238],th:72,sx:.95,sy:.62},ph:Math.PI*.9,dir:-1} };
+  var LG={ r:{el:Q(".LGR"),p:[70,224],st:{t:[172,237],th:-57,sx:.95,sy:.70},ph:0,  dir:1},
+           f:{el:Q(".LGF"),p:[500,205],st:{t:[418,237],th:72,sx:.95,sy:.68},ph:Math.PI*.9,dir:-1} };
   var st={t:0,w:0,y:0,sp:0,cr:0,tk:0,spd:0,pitch:0,vx:0,vy:0};
   var S={head:{a:0,v:0},ear:{a:0,v:0},tail:{a:0,v:0}};
   var cur={};
@@ -985,8 +985,8 @@ function Dog(svg){
       var L=LG[n], s=L.st, ph=rt+L.ph;
       var swing=(n==="r"?30:30)*sn(ph)*k*(1-w)*run, lift=Math.max(0,-cs(ph))*k*(1-w)*run;
       var th=lerp(0,s.th,u)+swing*L.dir*-1*(n==="r"?-1:1)*-1 + cr*(n==="r"?10:-9)*(1-w);
-      var sx=lerp(1,s.sx,u), sy=lerp(1,s.sy,u)*(1-.32*lift)*(1-.18*cr*(1-w));
-      var tx=lerp(L.p[0],s.t[0],u), ty=lerp(L.p[1],s.t[1],u)-lift*5;
+      var sx=lerp(1,s.sx,u), sy=lerp(1,s.sy,u)*(1-.14*lift)*(1-.12*cr*(1-w));
+      var tx=lerp(L.p[0],s.t[0],u), ty=lerp(L.p[1],s.t[1],u)-lift*3;
       L.m="translate("+tx.toFixed(1)+" "+ty.toFixed(1)+") scale("+sx.toFixed(3)+" "+sy.toFixed(3)+") rotate("+th.toFixed(2)+") translate("+(-L.p[0])+" "+(-L.p[1])+")";
     }
     var amp=run*k;
@@ -1110,7 +1110,7 @@ function entrar(n){
        .to(pos,{t:1,duration:2.1,ease:trap,onUpdate:place},"<.06")                       /* sigue la línea blanca hasta Lima */
        .to(cd.st,{tk:1,duration:.95,ease:"sine.inOut"},"<.12")                           /* recoge las patas en el punto más alto */
        .to(cd.st,{tk:0,duration:.8,ease:"sine.inOut"},"<.95")                            /* las vuelve a extender para caer */
-       .to(cd.st,{w:0,duration:.3,ease:"sine.inOut"},">-.12")                            /* toca el suelo */
+       .to(cd.st,{w:0,duration:.5,ease:"sine.inOut"},">-.2")                            /* toca el suelo */
        .to(cd.st,{cr:.8,duration:.16,ease:"power2.out"},"<")
        .to(cd.st,{cr:0,duration:.35,ease:"sine.out"})
        .to(cd.st,{spd:1.1},"<").to(cd.st,{spd:0,duration:1.0,ease:"sine.out"})           /* trota y frena */
